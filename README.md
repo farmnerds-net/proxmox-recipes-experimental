@@ -19,8 +19,7 @@ Advanced setup, container notes, logs, and the `recipe` command inside.
 
 | App | Recipe | Notes |
 | --- | ------ | ----- |
-
-None yet.
+| [Mansfield](docs/apps/mansfield.md) | `ct/mansfield.sh` | Self-hosted remote desktop server. Needs a `.deb` you serve yourself; installed but stopped until you add secrets and the server key. |
 
 ## Usage
 
