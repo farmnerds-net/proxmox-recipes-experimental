@@ -20,6 +20,7 @@ Advanced setup, container notes, logs, and the `recipe` command inside.
 | App | Recipe | Notes |
 | --- | ------ | ----- |
 | [Mansfield](docs/apps/mansfield.md) | `ct/mansfield.sh` | Self-hosted remote desktop server. Needs a `.deb` you serve yourself; installed but stopped until you add secrets and the server key. |
+| [Crawl4AI](docs/apps/crawl4ai.md) | `ct/crawl4ai.sh` | Web crawler API with a real browser, returns Markdown. No questions; makes its own API token. |
 
 ## Usage
 
